@@ -1,0 +1,3 @@
+# .gitignore file
+# Ignorar el archivo de variables de entorno para proteger secretos
+.env
